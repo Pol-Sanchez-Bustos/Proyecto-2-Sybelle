@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="Proyecto2 Sybelle/Proyecto2 Sybelle.csproj" />
+  <Project Path="ConectorApi/ConectorApi.csproj" Id="2a3a7a9f-6bb1-42e2-beae-128b96d39949" />
+  <Project Path="Model/Model.csproj" Id="ab8f2904-5dff-4613-8cbd-33ce75b03f59" />
+  <Project Path="Proyecto2 Sybelle/Proyecto2 Sybelle.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>
